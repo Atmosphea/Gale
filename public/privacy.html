@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Gale</title>
+<meta name="description" content="How Gale treats the books and settings on your device.">
+<link rel="canonical" href="https://gale.rocks/privacy">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<style>
+  html, body { margin: 0; background: #f4efe2; color: #1c1812; }
+  body { font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif; line-height: 1.65; }
+  main { max-width: 36rem; margin: 0 auto; padding: 4.5rem 1.5rem 5rem; }
+  h1 { font-weight: 500; font-size: 2.25rem; line-height: 1.15; margin: 0 0 0.4rem; }
+  .lede { font-style: italic; color: #4a443a; margin: 0 0 2.25rem; }
+  h2 { font-weight: 500; font-size: 1.25rem; margin: 2.25rem 0 0.6rem; }
+  p { margin: 0 0 1rem; }
+  a { color: #1c1812; }
+  footer { margin-top: 3rem; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy</h1>
+  <p class="lede">Gale is a reader that runs in your browser. This page describes what the app actually does with your files and data.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Gale has no accounts. The books you import, your place in each one, highlights, notes, presets, settings, and backgrounds you add are stored in this browser, using local storage and IndexedDB. They are not uploaded to Gale.</p>
+  <p>Export Data creates a file on your device that only you control. Nothing is uploaded. A service worker also keeps a copy of the app itself on your device so it can open offline.</p>
+  <p>Clearing this site’s data in your browser, or uninstalling the app, deletes your library. Export a backup first if you want to keep it.</p>
+
+  <h2>What is not in Gale</h2>
+  <p>There are no ads and no analytics in Gale.</p>
+
+  <h2>Requests the app makes</h2>
+  <p>The reader is served from gale.rocks, hosted on Cloudflare. Fonts and the libraries that open EPUB, PDF, and Word files are served from gale.rocks too.</p>
+  <p>When you open the reader, it loads React and ReactDOM from unpkg.com, which are what the page uses to run. Those requests go to unpkg, not to a Gale server that would see your books.</p>
+  <p>The monthly reading list is a Substack signup embedded in the reading room. An email entered there is sent to Substack, not stored in Gale.</p>
+  <p>The words-per-minute test uses a background photograph from Unsplash.</p>
+  <p>Read-aloud uses the voices provided by your device. Some operating systems supply certain voices online, under their own privacy terms.</p>
+
+  <footer><a href="/">Back to Gale</a></footer>
+</main>
+</body>
+</html>
